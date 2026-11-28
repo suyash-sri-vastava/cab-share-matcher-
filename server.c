@@ -35,9 +35,9 @@
 #define TEAM_NAME "Team Name Here"
 static const char *MEMBERS[][2] = {
     /* { "Member name",   "Scholar number" }, */
-    {"Member One",   "0000000001"},
-    {"Member Two",   "0000000002"},
-    {"Member Three", "0000000003"},
+    {"Suyash Shrivastava",   "26U010054"},
+    {"Rohan Sharma",   "26U010029"},
+    {"Abhishek Anand", "26U010056"},
 };
 /* ================================================== */
 
